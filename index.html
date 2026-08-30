@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Frogger Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>FROGGER</h1>
+    
+    <div id="game-wrapper">
+        <div id="start-screen" class="overlay">
+            <h2>FROGGER</h2>
+            <p>Usa le frecce direzionali per attraversare la strada!</p>
+            <button onclick="startGame()">GIOCA</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <h2 style="color: #ff0055;">GAME OVER</h2>
+            <p>Punteggio Finale: <span id="final-score">0</span></p>
+            <button onclick="restartGame()">RIPARTI</button>
+        </div>
+    </div>
+
+    <script src="immagini.js"></script>
+    <script src="gamearea.js"></script>
+    <script src="ostacoli.js"></script>
+    <script src="frog.js"></script>
+</body>
+</html>
